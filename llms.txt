@@ -8,12 +8,14 @@ Noah Tech offers an integrated cognitive and regenerative wellness program: cert
 
 - [Home — Cognitive & Regenerative Wellness Integrated Solutions](https://noahtech.health/): Company overview, integrated wellness services, medical-complex facilities, and contact details.
 - [Brain Aging Prevention — Certified MoCA](https://noahtech.health/cognit.html): Noah Tech is a Certified MoCA member (Rater ID USLYNWA710861409-01) providing standardized cognitive screening for early MCI detection.
+- [Regenerative Wellness & MSC Therapy Guide](https://noahtech.health/msctherapy.html): Regenerative wellness and mesenchymal stem cell (MSC) therapy service guide — view and download the official PDF.
 - [Clinical Trial NCT07214974](https://noahtech.health/trial.html): Early Phase 1 randomized, parallel-assignment, double-blind study (not yet recruiting) evaluating community MCI screening and investigational interventions including structured wellness care, stem cell therapy, and wearable brain-computer interface devices. Enrollment estimated at 600; follow-up up to 5 years.
 - [IRB Documentation](https://noahtech.health/irb.html): Institutional Review Board submission status and materials under review for NCT07214974 website recruitment. Current IRB submission status: pending.
 - [Trial Pre-Screening Interest Form](https://noahtech.health/IntakeForm.html): Express interest in pre-screening for NCT07214974. Does not enroll participants in the study.
 - [MCI Test — MoCA Assessment App](https://noahtech.health/MCItest.html): Professional iOS/iPadOS/macOS application that guides clinicians through standardized MoCA administration, scoring, and reporting.
 - [Memory Enhancement — Brain Training App](https://noahtech.health/memen.html): Clinically-informed picture-recognition memory-training app for individuals with MCI, available in eight languages.
-- [Contact & Service Guide](https://noahtech.health/contact.html): Downloadable wellness service guide (PDF) and scheduling links.
+- [Ageless Mind Workout](https://noahtech.health/AgelessMind.html): Digital brain workout program for cognitive wellness.
+- [Contact Us](https://noahtech.health/contact.html): Secure contact form for general inquiries, consultations, and wellness questions.
 - [Support](https://noahtech.health/support.html): App and service support contact information.
 
 ## Legal
@@ -23,9 +25,9 @@ Noah Tech offers an integrated cognitive and regenerative wellness program: cert
 
 ## Contact
 
-- General: info@noahtech.life
+- General inquiries & consultations: https://noahtech.health/contact.html
+- Regenerative wellness guide: https://noahtech.health/msctherapy.html
 - Privacy: privacy@noahtech.life
 - Legal: legal@noahtech.life
 - Support: help@noahtech.life
-- Booking: https://calendly.com/noahtech-info/30min
 - Address: 930 S 4th St Ste 209, Las Vegas, NV 89101, USA
