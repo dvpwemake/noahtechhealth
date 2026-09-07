@@ -1,10 +1,3 @@
-/* =====================================
-Template Name: 	Mediplus.
-Author Name: Naimur Rahman
-Website: http://wpthemesgrid.com/
-Description: Mediplus - Doctor HTML Template.
-Version:	1.1
-========================================*/   
 /*=======================================
 [Start Activation Code]
 =========================================
@@ -325,6 +318,16 @@ Version:	1.1
 	======================*/
 	$(window).on('load', function() {
 		$('.preloader').addClass('preloader-deactivate');
+	});
+
+	/* Mobile MCI Tools dropdown toggle */
+	document.querySelectorAll('.has-dropdown > a').forEach(function(link) {
+		link.addEventListener('click', function(e) {
+			if (window.innerWidth <= 991) {
+				e.preventDefault();
+				this.closest('.has-dropdown').classList.toggle('open');
+			}
+		});
 	});
 	
 	

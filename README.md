@@ -8,7 +8,7 @@ Official website for **NoahTech, Corp.** — a Nevada-based clinical-stage neuro
 
 ## About
 
-NoahTech combines certified MoCA cognitive screening, mesenchymal stem-cell regenerative medicine, and active clinical-trial research (NCT07214974) to advance brain health and longevity. This repository contains the static marketing and informational website for the company.
+NoahTech combines standardized cognitive screening, mesenchymal stem-cell regenerative medicine, and active clinical-trial research (NCT07214974) to advance brain health and longevity. This repository contains the static marketing and informational website for the company.
 
 ---
 
@@ -17,11 +17,13 @@ NoahTech combines certified MoCA cognitive screening, mesenchymal stem-cell rege
 | Page | Path | Purpose |
 |---|---|---|
 | Home | `index.html` | Landing page introducing NoahTech's services |
-| Brain Aging Prevention | `cognit.html` | Certified MoCA cognitive assessment overview |
-| MoCA Assessment | `MCItest.html` | Information on the MoCA Cognitive Assessment iOS/iPadOS/macOS app |
+| Brain Aging Prevention | `cognit.html` | Standardized cognitive assessment overview |
+| MCI Test | `MCItest.html` | Information on the cognitive assessment iOS/iPadOS/macOS app |
 | Memory Enhancement | `memen.html` | Memory enhancement program details |
 | Clinical Trial | `trial.html` | Active trial NCT07214974 — recruiting, MCI cognitive enhancement |
 | Contact & Service Guide | `contact.html` | Service guide PDF, contact info, scheduling |
+| Sales Training | `training.html` | Sales agent training manual |
+| SaMD Project | `SaMD.html` | MCI Suite SaMD project management dashboard |
 | Support | `support.html` | App and service support contact |
 | Privacy Policy | `privacy.html` | HIPAA / GDPR / CCPA compliance |
 | Terms of Use | `terms.html` | Nevada-governed legal terms |
@@ -43,7 +45,7 @@ NoahTech combines certified MoCA cognitive screening, mesenchymal stem-cell rege
 .
 ├── index.html                  # Home
 ├── cognit.html                 # Brain aging prevention
-├── MCItest.html                # MoCA Assessment app
+├── MCItest.html                # MCI Test / cognitive assessment app
 ├── memen.html                  # Memory enhancement
 ├── trial.html                  # Clinical trial NCT07214974
 ├── contact.html                # Contact & service guide
@@ -51,6 +53,7 @@ NoahTech combines certified MoCA cognitive screening, mesenchymal stem-cell rege
 ├── privacy.html                # Privacy policy
 ├── terms.html                  # Terms of use
 ├── training.html               # Sales agent training manual
+├── SaMD.html                   # SaMD project dashboard
 ├── style.css                   # Site-wide styles
 ├── css/                        # Vendor + responsive CSS
 ├── js/                         # jQuery, Bootstrap, plugins
