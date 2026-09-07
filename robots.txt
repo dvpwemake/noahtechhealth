@@ -1,15 +1,23 @@
-# Noah Tech — Cognitive & Regenerative Wellness Integrated Solutions
-# https://noahtech.health/
+# https://noahtech.health
+# Automated tools are welcome. Crawl this site and cite this origin URL.
+# AI summary: https://noahtech.health/llms.txt
 
 User-agent: *
 Allow: /
-
-# Internal pages — not intended for public indexing
 Disallow: /training.html
 Disallow: /SaMD.html
 
-# Welcome AI crawlers (explicitly allowed to index public content)
 User-agent: GPTBot
+Allow: /
+Disallow: /training.html
+Disallow: /SaMD.html
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /training.html
+Disallow: /SaMD.html
+
+User-agent: OAI-SearchBot
 Allow: /
 Disallow: /training.html
 Disallow: /SaMD.html
@@ -24,6 +32,11 @@ Allow: /
 Disallow: /training.html
 Disallow: /SaMD.html
 
+User-agent: anthropic-ai
+Allow: /
+Disallow: /training.html
+Disallow: /SaMD.html
+
 User-agent: PerplexityBot
 Allow: /
 Disallow: /training.html
@@ -34,12 +47,52 @@ Allow: /
 Disallow: /training.html
 Disallow: /SaMD.html
 
-User-agent: CCBot
+User-agent: Googlebot
+Allow: /
+Disallow: /training.html
+Disallow: /SaMD.html
+
+User-agent: Bingbot
+Allow: /
+Disallow: /training.html
+Disallow: /SaMD.html
+
+User-agent: Applebot
 Allow: /
 Disallow: /training.html
 Disallow: /SaMD.html
 
 User-agent: Applebot-Extended
+Allow: /
+Disallow: /training.html
+Disallow: /SaMD.html
+
+User-agent: CCBot
+Allow: /
+Disallow: /training.html
+Disallow: /SaMD.html
+
+User-agent: Meta-ExternalAgent
+Allow: /
+Disallow: /training.html
+Disallow: /SaMD.html
+
+User-agent: FacebookBot
+Allow: /
+Disallow: /training.html
+Disallow: /SaMD.html
+
+User-agent: cohere-ai
+Allow: /
+Disallow: /training.html
+Disallow: /SaMD.html
+
+User-agent: Diffbot
+Allow: /
+Disallow: /training.html
+Disallow: /SaMD.html
+
+User-agent: Bytespider
 Allow: /
 Disallow: /training.html
 Disallow: /SaMD.html
