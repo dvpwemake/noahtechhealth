@@ -6,95 +6,114 @@ User-agent: *
 Allow: /
 Disallow: /training.html
 Disallow: /SaMD.html
+Disallow: /qualify80.html
 
 User-agent: GPTBot
 Allow: /
 Disallow: /training.html
 Disallow: /SaMD.html
+Disallow: /qualify80.html
 
 User-agent: ChatGPT-User
 Allow: /
 Disallow: /training.html
 Disallow: /SaMD.html
+Disallow: /qualify80.html
 
 User-agent: OAI-SearchBot
 Allow: /
 Disallow: /training.html
 Disallow: /SaMD.html
+Disallow: /qualify80.html
 
 User-agent: ClaudeBot
 Allow: /
 Disallow: /training.html
 Disallow: /SaMD.html
+Disallow: /qualify80.html
 
 User-agent: Claude-Web
 Allow: /
 Disallow: /training.html
 Disallow: /SaMD.html
+Disallow: /qualify80.html
 
 User-agent: anthropic-ai
 Allow: /
 Disallow: /training.html
 Disallow: /SaMD.html
+Disallow: /qualify80.html
 
 User-agent: PerplexityBot
 Allow: /
 Disallow: /training.html
 Disallow: /SaMD.html
+Disallow: /qualify80.html
 
 User-agent: Google-Extended
 Allow: /
 Disallow: /training.html
 Disallow: /SaMD.html
+Disallow: /qualify80.html
 
 User-agent: Googlebot
 Allow: /
 Disallow: /training.html
 Disallow: /SaMD.html
+Disallow: /qualify80.html
 
 User-agent: Bingbot
 Allow: /
 Disallow: /training.html
 Disallow: /SaMD.html
+Disallow: /qualify80.html
 
 User-agent: Applebot
 Allow: /
 Disallow: /training.html
 Disallow: /SaMD.html
+Disallow: /qualify80.html
 
 User-agent: Applebot-Extended
 Allow: /
 Disallow: /training.html
 Disallow: /SaMD.html
+Disallow: /qualify80.html
 
 User-agent: CCBot
 Allow: /
 Disallow: /training.html
 Disallow: /SaMD.html
+Disallow: /qualify80.html
 
 User-agent: Meta-ExternalAgent
 Allow: /
 Disallow: /training.html
 Disallow: /SaMD.html
+Disallow: /qualify80.html
 
 User-agent: FacebookBot
 Allow: /
 Disallow: /training.html
 Disallow: /SaMD.html
+Disallow: /qualify80.html
 
 User-agent: cohere-ai
 Allow: /
 Disallow: /training.html
 Disallow: /SaMD.html
+Disallow: /qualify80.html
 
 User-agent: Diffbot
 Allow: /
 Disallow: /training.html
 Disallow: /SaMD.html
+Disallow: /qualify80.html
 
 User-agent: Bytespider
 Allow: /
 Disallow: /training.html
 Disallow: /SaMD.html
+Disallow: /qualify80.html
 
 Sitemap: https://noahtech.health/sitemap.xml
