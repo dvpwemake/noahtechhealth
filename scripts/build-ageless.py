@@ -66,7 +66,12 @@ def build(data):
             for e in exercises
         ],
         "publisher": {"@type": "Organization", "name": "Noah Tech, Corp.", "url": SITE + "/"},
-        "isBasedOn": "Workout to Go: A Sample Exercise Routine from the National Institute on Aging at NIH (Go4Life), NIH Publication No. 11-4258",
+        "isBasedOn": {
+            "@type": "CreativeWork",
+            "name": "Workout to Go: A Sample Exercise Routine from the National Institute on Aging at NIH (Go4Life)",
+            "identifier": "NIH Publication No. 11-4258",
+            "publisher": {"@type": "Organization", "name": "National Institute on Aging"},
+        },
     }
     crumbs = {
         "@context": "https://schema.org",
