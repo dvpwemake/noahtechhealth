@@ -1,0 +1,209 @@
+{
+ "ui": {
+  "pageTitle": "Ageless Mind · Workout Handbook",
+  "coverTitle": "Ageless Mind",
+  "coverSub": "Workout Handbook",
+  "coverLead": "A simple, gentle exercise routine — adapted from the National Institute on Aging — to build strength, balance, and flexibility anytime, anywhere.",
+  "scan": "Scan to open on your phone",
+  "mirror": "Mirror to TV for your convenience",
+  "sourceLabel": "Source",
+  "source": "Adapted from “Workout to Go: A Sample Exercise Routine from the National Institute on Aging at NIH” (Go4Life), NIH Publication No. 11-4258, reprinted March 2015. Not reviewed or endorsed by NIA.",
+  "tip": "Tip",
+  "copyright": "© 2024–2026 Noah Tech, Corp.",
+  "prev": "Previous slide",
+  "next": "Next slide",
+  "play": "Play or pause",
+  "full": "Full screen",
+  "goTo": "Go to slide",
+  "shareText": "Ageless Mind: a gentle strength, balance, and flexibility workout adapted from the National Institute on Aging."
+ },
+ "slides": [
+  {},
+  {
+   "kicker": "Before You Begin",
+   "title": "Get Ready",
+   "lead": "Thirteen easy exercises for strength, balance, and flexibility. Warm up for 5 minutes, do 10–15 reps of each, then stretch.",
+   "items": [
+    {
+     "h": "What you need",
+     "t": "Two tennis balls, a sturdy chair with arms, a towel, and two equal light weights (1–2 lb, or soup cans)."
+    },
+    {
+     "h": "Dress and drink",
+     "t": "Wear comfortable clothes, and drink water even if you don’t feel thirsty."
+    },
+    {
+     "h": "Warm up",
+     "t": "Walk, ride a bike, dance, or climb stairs for about 5 minutes."
+    },
+    {
+     "h": "Stop if it hurts",
+     "t": "Some soreness is normal; pain or exhaustion is not."
+    },
+    {
+     "h": "Move slowly, breathe",
+     "t": "Never bounce. Breathe out as you lift, and breathe in as you relax."
+    },
+    {
+     "h": "Check with your doctor",
+     "t": "If you haven’t had regular checkups, talk with your doctor first."
+    }
+   ]
+  },
+  {
+   "kicker": "Strength · 01",
+   "title": "Hand Grip",
+   "steps": [
+    "Hold a tennis ball in each hand.",
+    "Slowly squeeze as hard as you can; hold for 3–5 seconds.",
+    "Relax the squeeze slowly.",
+    "Repeat 10–15 times."
+   ]
+  },
+  {
+   "kicker": "Strength · 02",
+   "title": "Wall Push-Up",
+   "steps": [
+    "Face a wall, a little farther than arm’s length away, feet shoulder-width apart.",
+    "Place your palms flat on the wall at shoulder height and width.",
+    "Slowly bend your elbows, lowering your upper body toward the wall.",
+    "Hold 1 second, then push back until your arms are straight.",
+    "Repeat 10–15 times."
+   ]
+  },
+  {
+   "kicker": "Strength · 03",
+   "title": "Overhead Arm Raise",
+   "steps": [
+    "Hold weights at shoulder height, palms facing forward.",
+    "Slowly raise both arms overhead, keeping elbows slightly bent.",
+    "Hold the position for 1 second.",
+    "Slowly lower your arms. Repeat 10–15 times."
+   ],
+   "tip": "As you progress, use a heavier weight and alternate arms until both feel comfortable."
+  },
+  {
+   "kicker": "Strength · 04",
+   "title": "Back Leg Raise",
+   "steps": [
+    "Stand behind a sturdy chair, holding on for balance.",
+    "Slowly lift one leg straight back without bending the knee. Keep the standing leg slightly bent.",
+    "Hold 1 second, then slowly lower your leg.",
+    "Repeat 10–15 times with each leg."
+   ],
+   "tip": "As you progress, add ankle weights to make the exercise more challenging."
+  },
+  {
+   "kicker": "Strength · 05",
+   "title": "Side Leg Raise",
+   "steps": [
+    "Stand behind a sturdy chair, holding on for balance.",
+    "Slowly lift one leg out to the side. Keep your back straight and toes facing forward.",
+    "Hold 1 second, then slowly lower your leg.",
+    "Repeat 10–15 times with each leg."
+   ],
+   "tip": "As you progress, add ankle weights for more resistance."
+  },
+  {
+   "kicker": "Strength · 06",
+   "title": "Toe Stand",
+   "steps": [
+    "Stand behind a sturdy chair, feet shoulder-width apart, holding on for balance.",
+    "Slowly rise onto your tiptoes as high as possible.",
+    "Hold 1 second, then slowly lower your heels to the floor.",
+    "Repeat 10–15 times."
+   ],
+   "tip": "As you progress, try standing on one leg at a time for 10–15 reps each."
+  },
+  {
+   "kicker": "Balance · 01",
+   "title": "Stand on One Foot",
+   "steps": [
+    "Stand on one foot behind a sturdy chair, holding on for balance.",
+    "Hold the position for 10 seconds.",
+    "Repeat 10–15 times with each leg."
+   ],
+   "tip": "As you progress, challenge yourself with the balance exercises on the next slides."
+  },
+  {
+   "kicker": "Balance · 02",
+   "title": "Heel-to-Toe Walk",
+   "steps": [
+    "Place the heel of one foot just in front of the toes of the other foot.",
+    "Choose a spot ahead of you and focus on it to keep steady.",
+    "Take a step, putting your heel just in front of your other foot.",
+    "Repeat for 20 steps."
+   ],
+   "note": "If you feel unsteady, do this exercise near a wall so you can steady yourself if needed."
+  },
+  {
+   "kicker": "Balance · 03",
+   "title": "Balance Walk",
+   "steps": [
+    "Raise your arms to your sides at shoulder height.",
+    "Choose a spot ahead of you and focus on it to keep steady.",
+    "Walk in a straight line, one foot directly in front of the other.",
+    "Lift your back leg and pause 1 second before stepping. Repeat for 20 steps."
+   ]
+  },
+  {
+   "kicker": "Balance · 04",
+   "title": "Challenge Yourself",
+   "lead": "Exercises that strengthen your legs and ankles also improve your balance. As you steady, add these challenges.",
+   "steps": [
+    "Start by holding the chair with both hands for support.",
+    "Then try holding on with only one hand.",
+    "As you steady, use just one finger — or let go entirely.",
+    "When you feel steady, try the exercises with your eyes closed."
+   ]
+  },
+  {
+   "kicker": "Cool Down · 01",
+   "title": "Ankles",
+   "lead": "Cooling down lets your muscles return to rest. Take about 5 minutes for these four flexibility stretches.",
+   "steps": [
+    "Sit toward the edge of a sturdy chair and stretch your legs out in front of you.",
+    "With heels on the floor, bend your ankles to point your toes toward you.",
+    "Hold 10–30 seconds, then point your toes away and hold again.",
+    "Repeat 3–5 times."
+   ]
+  },
+  {
+   "kicker": "Flexibility · 02",
+   "title": "Back",
+   "steps": [
+    "Sit toward the front of a chair with armrests, feet flat, sitting tall.",
+    "Slowly twist to the left from your waist without moving your hips; turn your head left.",
+    "Hold the chair arm and hold 10–30 seconds, then slowly return forward.",
+    "Repeat 3–5 times on each side."
+   ],
+   "note": "If you’ve had hip or back surgery, talk with your doctor before trying this stretch."
+  },
+  {
+   "kicker": "Flexibility · 03",
+   "title": "Thigh",
+   "steps": [
+    "Stand behind a sturdy chair, feet shoulder-width apart, knees soft.",
+    "Hold the chair with your right hand; bend your left leg back and grab the foot.",
+    "Keep your knee pointing to the floor; gently pull until you feel a thigh stretch.",
+    "Hold 10–30 seconds. Repeat 3–5 times with each leg."
+   ],
+   "note": "No reach to your ankle? Loop a towel or belt around your foot and hold both ends."
+  },
+  {
+   "kicker": "Flexibility · 04",
+   "title": "Shoulder & Upper Arm",
+   "steps": [
+    "Stand with your feet shoulder-width apart.",
+    "Hold one end of a towel in your right hand and drape it down your back.",
+    "Reach behind your lower back and grasp the towel with your left hand.",
+    "Pull down gently until you feel a stretch. Repeat 3–5 times on each side."
+   ]
+  },
+  {
+   "kicker": "Progressing",
+   "title": "You’re ready to do more",
+   "lead": "You’ll begin to feel stronger and more energetic. As the exercises get easier, build on the benefits — add weight, take on the balance challenges, or reach a little farther in your stretches. Don’t forget to congratulate yourself."
+  }
+ ]
+}

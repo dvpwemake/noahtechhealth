@@ -14,7 +14,7 @@ Noah Tech offers an integrated cognitive and regenerative wellness program: stan
 - [Trial Pre-Screening Interest Form](https://noahtech.health/IntakeForm.html): Express interest in pre-screening for NCT07214974. Does not enroll participants in the study.
 - [MCI Test — Cognitive Assessment App](https://noahtech.health/MCItest.html): Professional iOS/iPadOS/macOS application that guides clinicians through standardized cognitive administration, scoring, and reporting.
 - [Memory Enhancement — Brain Training App](https://noahtech.health/memen.html): Clinically-informed picture-recognition memory-training app for individuals with MCI, available in eight languages.
-- [Ageless Mind Workout](https://noahtech.health/AgelessMind.html): Digital brain workout program for cognitive wellness.
+- [Ageless Mind Workout Handbook](https://noahtech.health/AgelessMind.html): 13 gentle strength, balance and flexibility exercises for older adults, with photos and steps, adapted from the National Institute on Aging.
 - [Contact Us](https://noahtech.health/contact.html): Secure contact form for general inquiries, consultations, and wellness questions.
 - [Support](https://noahtech.health/support.html): App and service support contact information.
 
