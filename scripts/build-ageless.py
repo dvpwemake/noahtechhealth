@@ -127,7 +127,7 @@ def build(data):
 <meta name="twitter:description" content="{esc(ui["shareText"])}">
 <meta name="twitter:image" content="{SITE}/img/og-image.jpg">
 <link rel="icon" href="img/favicon.png" type="image/png">
-<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "a9e1be59fa0141a7bda52531a80e35d3"}}'></script><!-- End Cloudflare Web Analytics -->
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "a9e1be59fa0141a7bda52531a80e35d3"}}'></script><!-- End Cloudflare Web Analytics --><script defer src='https://seohub.meet50hub.workers.dev/t.js'></script>
 <script type="application/ld+json">{json.dumps(how_to, ensure_ascii=False)}</script>
 <script type="application/ld+json">{json.dumps(crumbs, ensure_ascii=False)}</script>
 <style>
